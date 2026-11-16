@@ -1,0 +1,55 @@
+import React from "react";
+
+function Contact() {
+  return (
+    <section className="contact" id="contact">
+      <div className="contact-container">
+        <p className="section-subtitle">GET IN TOUCH</p>
+
+        <h2>
+          Contact <span>Me</span>
+        </h2>
+
+        <p className="contact-description">
+          I am currently looking for opportunities as a Full Stack Developer.
+          Feel free to contact me for job opportunities or collaboration.
+        </p>
+
+        <div className="contact-details">
+          <p>
+            <strong>Email:</strong>{" "}
+            <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a>
+          </p>
+
+          <p>
+            <strong>LinkedIn:</strong>{" "}
+            <a
+              href="https://www.linkedin.com/in/menaka-subramanian-0650bb236/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Visit My LinkedIn
+            </a>
+          </p>
+
+          <p>
+            <strong>GitHub:</strong>{" "}
+            <a
+              href="https://github.com/Menaka-anvi"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Visit My GitHub
+            </a>
+          </p>
+        </div>
+
+        <a href="mailto:menakasubramanian12@gmail.com" className="btn-primary">
+          Send Me an Email
+        </a>
+      </div>
+    </section>
+  );
+}
+
+export default Contact;
