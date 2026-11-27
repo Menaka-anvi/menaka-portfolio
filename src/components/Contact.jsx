@@ -44,7 +44,10 @@ function Contact() {
           </p>
         </div>
 
-        <a href="mailto:menakasubramanian12@gmail.com" className="btn-primary">
+        <a
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=menakasubramanian12@gmail.com"
+          className="btn-primary"
+        >
           menakasubramanian12@gmail.com
         </a>
       </div>
