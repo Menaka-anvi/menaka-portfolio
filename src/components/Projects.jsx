@@ -60,6 +60,10 @@ function Projects() {
               <a href={project.github} className="project-link">
                 GitHub Code →
               </a>
+
+              <a href={project.LiveDemo} className="project-link">
+                Live Demo →
+              </a>
             </div>
           ))}
         </div>
