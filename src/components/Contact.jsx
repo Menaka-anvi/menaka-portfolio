@@ -45,7 +45,7 @@ function Contact() {
         </div>
 
         <a href="mailto:menakasubramanian12@gmail.com" className="btn-primary">
-          Send Me an Email
+          menakasubramanian12@gmail.com
         </a>
       </div>
     </section>

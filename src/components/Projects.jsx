@@ -7,28 +7,32 @@ function Projects() {
       description:
         "A full-stack book management application that allows users to add, view, edit and delete books. Includes book details such as title, author, genre and price.",
       technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
-      github: "#",
+      github: "https://github.com/Menaka-anvi/book-management-system",
+      LiveDemo: "https://book-management-system-ssm12.vercel.app/",
     },
     {
       title: "Social Media Application",
       description:
         "A social media application with user authentication, profile management and Two-Factor Authentication using QR code setup and OTP verification.",
       technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
-      github: "#",
+      github: "https://github.com/Menaka-anvi/social-media-app",
+      LiveDemo: "https://social-media-app-frontend-ssm12.vercel.app/",
     },
     {
       title: "E-commerce Shopping Cart",
       description:
         "An online shopping application that allows users to browse products and manage their shopping cart.",
       technologies: ["React.js", "Django", "Python", "REST API"],
-      github: "#",
+      github: "https://github.com/Menaka-anvi/majorproject1",
+      LiveDemo: "https://majorproject1-rfx4.vercel.app/",
     },
     {
       title: "React News App",
       description:
         "A React-based news application that displays news articles and helps users explore the latest updates.",
       technologies: ["React.js", "JavaScript", "HTML", "CSS", "API"],
-      github: "#",
+      github: "https://github.com/Menaka-anvi/react-news-app",
+      LiveDemo: "https://react-news-app-amber.vercel.app/",
     },
   ];
 
