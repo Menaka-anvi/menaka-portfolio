@@ -12,7 +12,7 @@ function Contact() {
 
         <p className="contact-description">
           I am currently looking for opportunities as a Full Stack Developer.
-          Feel free to contact me for job opportunities or collaboration.
+          Feel free to contact me for job opportunities.
         </p>
 
         <div className="contact-details">
