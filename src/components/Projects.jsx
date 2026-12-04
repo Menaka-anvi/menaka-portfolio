@@ -3,14 +3,6 @@ import React from "react";
 function Projects() {
   const projects = [
     {
-      title: "Book App Store",
-      description:
-        "A full-stack book management application that allows users to add, view, edit and delete books. Includes book details such as title, author, genre and price.",
-      technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
-      github: "https://github.com/Menaka-anvi/book-management-system",
-      LiveDemo: "https://book-management-system-ssm12.vercel.app/",
-    },
-    {
       title: "Social Media Application",
       description:
         "A social media application with user authentication, profile management and Two-Factor Authentication using QR code setup and OTP verification.",
